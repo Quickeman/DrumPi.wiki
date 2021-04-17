@@ -43,4 +43,12 @@ cd DrumPi
 
 The DrumPi program is now set up and installed on your machine. Happy drumming!
 
+## Unit Tests
+
+To run the suite of unit tests, run:
+```
+./run_tests
+```
+from the terminal.
+
 See the [User Manual](https://github.com/Quickeman/DrumPi/wiki/User-Manual) for instructions on how to use the DrumPi.
