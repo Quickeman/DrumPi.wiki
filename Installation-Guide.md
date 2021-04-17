@@ -1,4 +1,4 @@
-This page provides instructions on how to correctly install the DrumPi program.
+This page provides instructions for how to correctly install the DrumPi program.
 
 ## Prerequisites
 
