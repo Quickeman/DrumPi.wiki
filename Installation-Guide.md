@@ -2,7 +2,7 @@ This page provides instructions on how to correctly install the DrumPi program.
 
 ## Prerequisites
 
-In order for the DrumPi program to function correctly, the following prerequisites must be installed on the Raspberry Pi:
+In order for the DrumPi program to function correctly, the following prerequisites must first be installed on the Raspberry Pi:
 - git
 - cmake
 - libboost-test-dev
@@ -21,7 +21,7 @@ sudo adduser $(whoami) input
 sudo adduser $(whoami) audio
 sudo adduser $(whoami) spi
 ```
-Reboot system before continuing.   
+Reboot your system before continuing.   
 
 ## Enable SPI Interface
 
@@ -32,7 +32,7 @@ sudo raspi-config
 Navigate to Interface Options -> SPI.   
 Enable SPI interface.   
 
-##DrumPi
+## Installing DrumPi
 
 Once the above steps have been completed, the DrumPi program can be downloaded and built by running the following in a terminal:
 ```
