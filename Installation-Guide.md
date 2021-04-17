@@ -1,0 +1,1 @@
+This page provides instructions on how to install the DrumPi program.
