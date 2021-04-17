@@ -1,6 +1,6 @@
 Welcome to the DrumPi user manual! Here you can find instructions on how to use the DrumPi application.
 
-## Starting and Stopping the DrumPi application
+## Starting and stopping the DrumPi application
 
 To start the DrumPi, enter:
 ```
@@ -33,12 +33,11 @@ L		Play drum 7
 
 In this mode, the user can set up a 16 beat sequence that plays in a loop.  
 
-When this mode is first entered, the display will default to page 1 (beats 1-8) for drum 1.  
-Switch between page 1 (beats 1-8) and page 2 (beats 9-16) by pressing TAB.  
-Select the drum you wish to add to the sequence by pressing the corresponding drum key.  
-The display will update to show the current sequence for the selected drum.  
-Pressing 1-8 will cause that drum to trigger on beat 1-8 when page 1 is displayed or beat 9-16 when page 2 is displayed.  
-Playback can be started or stopped by pressing SPACEBAR.
+- When this mode is first entered, the display will default to page 1 (beats 1-8) for drum 1.  
+- Switch between page 1 (beats 1-8) and page 2 (beats 9-16) by pressing TAB.  
+- Select the drum you wish to add to the sequence by pressing the corresponding drum key. The display will update to show the current sequence for the selected drum.  
+- Pressing 1-8 will cause that drum to trigger on beat 1-8 when page 1 is displayed or beat 9-16 when page 2 is displayed.  
+- Playback can be started or stopped by pressing SPACEBAR.
 ```
 KEY		ACTION
 A,S,D,F,J,K,L,;	Select drum
