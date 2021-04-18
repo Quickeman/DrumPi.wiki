@@ -8,4 +8,4 @@ Here you can find instructions for how to install and use the DrumPi application
 
 - [User Manual](https://github.com/Quickeman/DrumPi/wiki/User-Manual)
 
-- Documentation (Link to be added soon)
+- [Documentation](https://quickeman.github.io/DrumPi/html/index.html)
