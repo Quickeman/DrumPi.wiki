@@ -8,7 +8,7 @@ To start the DrumPi, enter:
 ```
 in a terminal from the DrumPi directory.
 
-To exit the application, press ESC.
+To exit the application, press ESC or CTRL-C.
 
 When first started, the DrumPi defaults to PERFORMANCE MODE.
 
