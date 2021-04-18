@@ -55,7 +55,7 @@ This mode can only be entered from SEQUENCER MODE.
 ```
 KEY		ACTION
 .		Increase tempo
-,		decrease tempo
+,		Decrease tempo
 T		Exit SET TEMPO MODE, return to SEQUENCER MODE
 BACKSPACE	Exit SET TEMPO MODE, return to SEQUENCER MODE
 ```
