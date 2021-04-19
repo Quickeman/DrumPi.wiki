@@ -11,3 +11,8 @@ Here you can find instructions for how to install and use the DrumPi application
 - [Documentation](https://quickeman.github.io/DrumPi/html/index.html)
 
 - [Realtime Analysis](https://github.com/Quickeman/DrumPi/wiki/Realtime-Analysis)
+
+Contributors:
+* Stuart Ball – 2260112B
+* Murdo Graham – 2261517G
+* Finn Quicke – 2256694Q
