@@ -24,7 +24,7 @@ These figures allow for calculating a fairly precise latency to the audio stream
 The latency will be 2.5 ± 0.5 periods, or 320 ± 64 samples.
 For the used sample rate of 48kHz, this translates to a time latency of 6.67ms ± 1.33ms – a maximum deviation of 20%.
 
-The latency in a drum sound being heard can be attributed to this in addition to the keyboard interpreter's latency.
+The latency in a drum sound being heard can be attributed to this in addition to the keyboard interpreter's latency discussed above.
 Of these, the buffer-induced latency is by far the dominant.
 
 Trained musicians can hear as little as 10ms of latency in audio, so this figure is within acceptable bounds.
