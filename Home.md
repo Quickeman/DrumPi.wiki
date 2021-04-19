@@ -9,3 +9,5 @@ Here you can find instructions for how to install and use the DrumPi application
 - [User Manual](https://github.com/Quickeman/DrumPi/wiki/User-Manual)
 
 - [Documentation](https://quickeman.github.io/DrumPi/html/index.html)
+
+- [Realtime Analysis](https://github.com/Quickeman/DrumPi/wiki/Realtime-Analysis)
